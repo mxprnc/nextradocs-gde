@@ -1,5 +1,37 @@
 # NextraDocs GDE (Goal Driven Execution)
+> NextraDocs GDE (Goal Driven Execution) 문서 사이트입니다.
 
-NextraDocs GDE (Goal Driven Execution) 문서 사이트입니다.
+GDE(Goal Driven Execution)와 GDE를 조율할 다른 에이전트 흐름은 다음과 같이 구성 예정입니다.
 
+- [Execution](/gde/gde-executor)
+- [Orchestrator](/gde/gde-orchestrator)
+- [Worker](/gde/gde-worker)
+- [Manager](/gde/gde-manager)
+- [Uncategorized](/gde/uncategorized)
+
+
+## GDE
+GDE (Goal Driven Execution) 은 Harness Engineering 기반의 루프 프로그래밍 또는 Agentic Workflow 를 수행하기 위한 구조와 스펙을 정의하기 위한 내용들을 다룹니다. Agentic Workflow, Harness Engineering 을 다루더라도, 특정 기술을 사용한다는 의미보다는 이 개념들을 사용해서 내가 '무엇을 도출해내는 도구를 만들기를 원하는지'를 곰곰히 생각해보니 저는 'Goal' 에 도달할 수 있는 워크플로우 및 하네스 엔지니어링을 원한것이구나 하는 결론에 도달했습니다. 현재는 프로그래밍에 적합하게 맞춰진 gde-software-development 를 개발하고 있지만, 추후 자료조사, 일상 자료 csv 추출 등 여러가지 분야에 대해 gde 템플릿/스킬 역시 만들어 나갈 예정입니다.
+아직 50% 정도 완료되었고 skill 로 존재합니다. 언어 종류별 TDD 방어장치, PR 관련 스크립트 등의 처리들도 필요합니다. 잠시 작업을 멈춰둔 상태입니다.
+
+gde-software-development
+- https://github.com/mxprnc/gde-software-development
+
+
+## GDE Orchestrator
+GDE 를 개발하기 시작한 가장 큰 이유는 퀀트 모델 발굴을 위해서 입니다. '유가', '현금흐름', '채권금리' 등 여러가지 팩터에 대해서 Agent 가 GDE 를 10개\~20개의 에이전트로 띄워서 시뮬레이션을 돌리면서 현재시점에서 과거 5~7년 동안 유망한 전략을 발굴해내는 것이 목적입니다. Orchestrator 에서 전략 모델에 대해서는 여러가지 컴포넌트그룹으로 묶어서 그룹별 전략을 Agent 가 시뮬레이션 결과를 유의미한 갯수만큼의 테스트를 통해 현황을 파악 한 후 그다음 전략을 세우는 등의 동작을 하는 것이 목적입니다.
+퀀트 개발 용도의 gde, gde-orchestrator 는 별도로 템플릿을 개발 중이며, 비공개 예정입니다. World Quant Brain 의 Resarch Consultant 활동에 필요한 작업이고, 공개할수 없을 듯 합니다.
+
+
+## GDE Worker
+여기까지 확장될지는 아직 저도 모르겠습니다.
+Worker 가 Orchestrator 여러 개를 돌리고, Worker 역시 Agent 가 각각의 Orchestrator를 동적으로 돌리고 통찰을 통해 얻은 내용을 통해 Orchestrator 의 종료/생성 등을 고려하게 됩니다.
+
+
+## GDE Manager
+여기까지 확장할지는 아직 저도 모르겠습니다. 퀀트 모델 발굴 시에 더 큰 조율자가 필요하거나 가용성이 더 필요하면 도입하게 되겠다 싶습니다.
+
+
+## 마치면서
+현재 블로그는 정리를 해둔 것이 거의 없습니다. 아직 skill 몇개 만들어둔게 전부입니다. 퀀트와 Anotavis 라는 애플리케이션을 개발하면서 추가적인 개발 필요사항을 업데이트해나갈 예정입니다.
 
