@@ -1,0 +1,32 @@
+{
+  "name": "nextradocs-gde",
+  "version": "1.0.0",
+  "description": "Nextradocs gde",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postbuild": "pagefind --site .next/server/app --output-path public/_pagefind"
+  },
+  "overrides": {
+    "zod": "4.3.6"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "next": "^16.5.3",
+    "nextra": "^4.6.1",
+    "nextra-theme-docs": "^4.6.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "pagefind": "^1.6.0",
+    "typescript": "^6.0.3"
+  }
+}
